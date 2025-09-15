@@ -9,8 +9,6 @@
 ## 🚀 Features
 
 - 📝 Summarize long texts into short, meaningful summaries  
-- 🔤 Generate creative content (stories, intros, descriptions)  
-- 🌐 Translate text between languages  
 - ⚡ Built with **FastAPI**, integrates **Gemini Pro**  
 - 🔐 Secure with API Key  
 - ✅ UI support at `/docs`
@@ -25,7 +23,7 @@
             ▼
      [ FastAPI App ]
             │
-     /summarize, /generate-story, /translate
+     /summarize
             │
             ▼
     [ Google Gemini Pro API ]
